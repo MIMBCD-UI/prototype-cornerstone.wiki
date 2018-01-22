@@ -22,7 +22,7 @@ Communication between devices using the [DICOM network protocol](https://www.ncb
 
 ### Study List
 
-`[studyList.json](https://github.com/MIMBCD-UI/prototype-cornerstone/blob/master/src/studyList.json)`
+[`studyList.json`](https://github.com/MIMBCD-UI/prototype-cornerstone/blob/master/src/studyList.json)
 
 ```
 {
@@ -60,7 +60,7 @@ Communication between devices using the [DICOM network protocol](https://www.ncb
 
 ### Studies
 
-`[anonymized5.json](https://github.com/MIMBCD-UI/prototype-cornerstone/blob/master/src/studies/anonymized5.json)`
+[`anonymized5.json`](https://github.com/MIMBCD-UI/prototype-cornerstone/blob/master/src/studies/anonymized5.json)
 
 ```
 {
