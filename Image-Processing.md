@@ -2,8 +2,18 @@ Communication between devices using the [DICOM network protocol](https://www.ncb
 
 <img src="https://github.com/MIMBCD-UI/master-dissertation/blob/master/src/images/dicom_objects.png"/>
 
-## Example
+## Example ([DICOM Server](https://github.com/MIMBCD-UI/prototype-cornerstone/blob/master/README.md#run))
 
 [Image](https://drive.google.com/file/d/1Htm3NJB8H6XIOXqfgI5YUsYXfe2amiT7/view?usp=sharing)
 
 <img src="https://github.com/MIMBCD-UI/prototype-cornerstone/blob/master/assets/orthanc_example.svg"/>
+
+[Orthanc Server](http://localhost:8042/)
+
+[Patient's List](http://localhost:8042/patients/)
+
+[Study's List](http://localhost:8042/studies/)
+
+[Serie's List](http://localhost:8042/series/)
+
+[Instance's List](http://localhost:8042/instances/)
