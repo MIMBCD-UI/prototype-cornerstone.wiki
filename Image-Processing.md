@@ -17,3 +17,5 @@ Communication between devices using the [DICOM network protocol](https://www.ncb
 [Series](http://localhost:8042/series/)
 
 [Instances](http://localhost:8042/instances/)
+
+`numImages` => `counter(imageId)`
