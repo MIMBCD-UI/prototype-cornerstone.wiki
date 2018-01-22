@@ -6,4 +6,4 @@ Communication between devices using the [DICOM network protocol](https://www.ncb
 
 [Image](https://drive.google.com/file/d/1Htm3NJB8H6XIOXqfgI5YUsYXfe2amiT7/view?usp=sharing)
 
-<img src="https://github.com/MIMBCD-UI/prototype-cornerstone/blob/master/assets/orthanc_example.png"/>
+<img src="https://github.com/MIMBCD-UI/prototype-cornerstone/blob/master/assets/orthanc_example.svg"/>
