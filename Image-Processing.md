@@ -10,10 +10,10 @@ Communication between devices using the [DICOM network protocol](https://www.ncb
 
 [Orthanc Server](http://localhost:8042/)
 
-[Patient's List](http://localhost:8042/patients/)
+[Patients](http://localhost:8042/patients/)
 
-[Study's List](http://localhost:8042/studies/)
+[Studies](http://localhost:8042/studies/)
 
-[Serie's List](http://localhost:8042/series/)
+[Series](http://localhost:8042/series/)
 
-[Instance's List](http://localhost:8042/instances/)
+[Instances](http://localhost:8042/instances/)
